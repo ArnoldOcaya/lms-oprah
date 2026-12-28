@@ -57,3 +57,11 @@ vendor/
 .expo/
 build/
 dist/
+node_modules/
+.env
+.env.*
+vendor/
+*.log
+.expo/
+build/
+dist/
